@@ -1,0 +1,1788 @@
+# ========================================
+#         Configuration PrisonTycoon
+# ========================================
+# Plugin Prison
+# Auteur: PrisonCore
+# Version: 1.0.0
+
+# ========================================
+#           OPTIONS GÉNÉRALES
+# ========================================
+
+debug: false
+auto-save-interval: 300 # secondes (5 minutes)
+cache-cleanup-interval: 3000 # secondes (50 minutes)
+
+# ========================================
+#        MINES NORMALES (A-Z)
+# ========================================
+
+mines:
+  # Mine A - Mine de débutant (rang par défaut, pas de prix)
+  mine-a:
+    world: MineA
+    coordinates:
+      min-x: 60
+      min-y: 33
+      min-z: -67
+      max-x: 12
+      max-y: 74
+      max-z: -19
+    blocks:
+      stone: 0.60
+      cobblestone: 0.25
+      coal_ore: 0.10
+      iron_ore: 0.05
+    display-name: "§fMine A"
+    description: "Mine de débutant"
+    teleport:
+      x: 7
+      y: 75
+      z: -42
+      yaw: -90
+      pitch: 0
+
+  # Mine B
+  mine-b:
+    world: MineB
+    coordinates:
+      min-x: 61
+      min-y: 33
+      min-z: -63
+      max-x: 13
+      max-y: 74
+      max-z: -15
+    blocks:
+      stone: 0.50
+      cobblestone: 0.20
+      coal_ore: 0.15
+      iron_ore: 0.10
+      gold_ore: 0.05
+    rankup-price: 1000
+    display-name: "§fMine B"
+    description: "Mine débutant+"
+
+  # Mine C
+  mine-c:
+    world: MineC
+    coordinates:
+      min-x: 58
+      min-y: 33
+      min-z: -62
+      max-x: 10
+      max-y: 74
+      max-z: -14
+    blocks:
+      stone: 0.35
+      coal_ore: 0.25
+      iron_ore: 0.20
+      gold_ore: 0.15
+      diamond_ore: 0.05
+    rankup-price: 5000
+    display-name: "§fMine C"
+    description: "Mine intermédiaire"
+
+  # Mine D
+  mine-d:
+    world: MineD
+    coordinates:
+      min-x: 60
+      min-y: 32
+      min-z: -67
+      max-x: 12
+      max-y: 73
+      max-z: -19
+    blocks:
+      stone: 0.20
+      coal_ore: 0.25
+      iron_ore: 0.25
+      gold_ore: 0.20
+      lapis_ore: 0.05
+      diamond_ore: 0.05
+    rankup-price: 15000
+    display-name: "§fMine D"
+    description: "Mine intermédiaire+"
+
+  # Mine E
+  mine-e:
+    world: MineE
+    coordinates:
+      min-x: 62
+      min-y: 33
+      min-z: -69
+      max-x: 14
+      max-y: 74
+      max-z: -21
+    blocks:
+      stone: 0.10
+      coal_ore: 0.25
+      iron_ore: 0.30
+      gold_ore: 0.20
+      lapis_ore: 0.08
+      diamond_ore: 0.07
+    rankup-price: 50000
+    display-name: "§8Mine E"
+    description: "Mine avancée"
+
+  # Mine F
+  mine-f:
+    world: MineF
+    coordinates:
+      min-x: 58
+      min-y: 33
+      min-z: -62
+      max-x: 10
+      max-y: 74
+      max-z: -14
+    blocks:
+      coal_ore: 0.20
+      iron_ore: 0.30
+      gold_ore: 0.25
+      redstone_ore: 0.10
+      lapis_ore: 0.08
+      diamond_ore: 0.07
+    rankup-price: 100000
+    display-name: "§8Mine F"
+    description: "Mine avancée+"
+
+  # Mine G
+  mine-g:
+    world: MineG
+    coordinates:
+      min-x: 63
+      min-y: 33
+      min-z: -62
+      max-x: 15
+      max-y: 74
+      max-z: -14
+    blocks:
+      coal_ore: 0.15
+      iron_ore: 0.25
+      gold_ore: 0.30
+      redstone_ore: 0.10
+      lapis_ore: 0.10
+      diamond_ore: 0.10
+    rankup-price: 250000
+    display-name: "§2Mine G"
+    description: "Mine experte"
+
+  # Mine H
+  mine-h:
+    world: MineH
+    coordinates:
+      min-x: 58
+      min-y: 33
+      min-z: -74
+      max-x: 10
+      max-y: 74
+      max-z: -26
+    blocks:
+      iron_ore: 0.25
+      gold_ore: 0.35
+      redstone_ore: 0.10
+      lapis_ore: 0.10
+      diamond_ore: 0.15
+      emerald_ore: 0.05
+    rankup-price: 500000
+    display-name: "§2Mine H"
+    description: "Mine experte+"
+
+  # Mine I
+  mine-i:
+    world: MineI
+    coordinates:
+      min-x: 64
+      min-y: 33
+      min-z: -70
+      max-x: 16
+      max-y: 74
+      max-z: -22
+    blocks:
+      iron_ore: 0.15
+      gold_ore: 0.35
+      diamond_ore: 0.25
+      emerald_ore: 0.15
+      lapis_ore: 0.10
+    rankup-price: 1000000
+    display-name: "§aMine I"
+    description: "Mine professionnelle"
+
+  # Mine J
+  mine-j:
+    world: MineJ
+    coordinates:
+      min-x: 62
+      min-y: 33
+      min-z: -64
+      max-x: 14
+      max-y: 74
+      max-z: -16
+    blocks:
+      gold_ore: 0.40
+      diamond_ore: 0.30
+      emerald_ore: 0.20
+      iron_ore: 0.10
+    rankup-price: 2000000
+    display-name: "§aMine J"
+    description: "Mine professionnelle+"
+
+  # Mine K
+  mine-k:
+    world: MineK
+    coordinates:
+      min-x: 58
+      min-y: 33
+      min-z: -67
+      max-x: 10
+      max-y: 74
+      max-z: -19
+    blocks:
+      gold_ore: 0.35
+      diamond_ore: 0.35
+      emerald_ore: 0.25
+      ancient_debris: 0.05
+    rankup-price: 5000000
+    display-name: "§eMine K"
+    description: "Mine élite"
+
+  # Mine L
+  mine-l:
+    world: MineL
+    coordinates:
+      min-x: 59
+      min-y: 33
+      min-z: -63
+      max-x: 11
+      max-y: 74
+      max-z: -15
+    blocks:
+      gold_ore: 0.30
+      diamond_ore: 0.40
+      emerald_ore: 0.20
+      ancient_debris: 0.10
+    rankup-price: 10000000
+    display-name: "§eMine L"
+    description: "Mine élite+"
+
+  # Mine M
+  mine-m:
+    world: MineM
+    coordinates:
+      min-x: 59
+      min-y: 33
+      min-z: -64
+      max-x: 11
+      max-y: 74
+      max-z: -16
+    blocks:
+      diamond_ore: 0.45
+      emerald_ore: 0.30
+      gold_ore: 0.15
+      ancient_debris: 0.10
+    rankup-price: 25000000
+    display-name: "§6Mine M"
+    description: "Mine maîtrise"
+
+  # Mine N
+  mine-n:
+    world: MineN
+    coordinates:
+      min-x: 61
+      min-y: 33
+      min-z: -68
+      max-x: 13
+      max-y: 74
+      max-z: -20
+    blocks:
+      diamond_ore: 0.50
+      emerald_ore: 0.25
+      gold_ore: 0.10
+      ancient_debris: 0.15
+    rankup-price: 50000000
+    display-name: "§6Mine N"
+    description: "Mine maîtrise+"
+
+  # Mine O
+  mine-o:
+    world: MineO
+    coordinates:
+      min-x: 63
+      min-y: 33
+      min-z: -71
+      max-x: 15
+      max-y: 74
+      max-z: -23
+    blocks:
+      diamond_ore: 0.50
+      emerald_ore: 0.30
+      ancient_debris: 0.20
+    rankup-price: 100000000
+    display-name: "§cMine O"
+    description: "Mine supérieure"
+
+  # Mine P
+  mine-p:
+    world: MineP
+    coordinates:
+      min-x: 59
+      min-y: 33
+      min-z: -63
+      max-x: 11
+      max-y: 74
+      max-z: -15
+    blocks:
+      diamond_ore: 0.45
+      emerald_ore: 0.30
+      ancient_debris: 0.20
+      netherite_block: 0.05
+    rankup-price: 200000000
+    display-name: "§cMine P"
+    description: "Mine supérieure+"
+
+  # Mine Q
+  mine-q:
+    world: MineQ
+    coordinates:
+      min-x: 62
+      min-y: 33
+      min-z: -64
+      max-x: 14
+      max-y: 74
+      max-z: -16
+    blocks:
+      diamond_ore: 0.40
+      emerald_ore: 0.30
+      ancient_debris: 0.20
+      netherite_block: 0.10
+    rankup-price: 500000000
+    display-name: "§4Mine Q"
+    description: "Mine légendaire"
+
+  # Mine R
+  mine-r:
+    world: MineR
+    coordinates:
+      min-x: 64
+      min-y: 33
+      min-z: -65
+      max-x: 16
+      max-y: 74
+      max-z: -17
+    blocks:
+      diamond_ore: 0.40
+      emerald_ore: 0.25
+      ancient_debris: 0.25
+      netherite_block: 0.10
+    rankup-price: 1000000000
+    display-name: "§4Mine R"
+    description: "Mine légendaire+"
+
+  # Mine S
+  mine-s:
+    world: MineS
+    coordinates:
+      min-x: 120
+      min-y: 67
+      min-z: 120
+      max-x: 42
+      max-y: 116
+      max-z: 42
+    blocks:
+      diamond_ore: 0.35
+      emerald_ore: 0.30
+      ancient_debris: 0.20
+      netherite_block: 0.15
+    rankup-price: 2500000000
+    display-name: "§dMine S"
+    description: "Mine mythique"
+
+  # Mine T
+  mine-t:
+    world: MineT
+    coordinates:
+      min-x: 120
+      min-y: 66
+      min-z: 120
+      max-x: 42
+      max-y: 115
+      max-z: 42
+    blocks:
+      diamond_ore: 0.30
+      emerald_ore: 0.30
+      ancient_debris: 0.25
+      netherite_block: 0.15
+    rankup-price: 5000000000
+    display-name: "§dMine T"
+    description: "Mine mythique+"
+
+  # Mine U
+  mine-u:
+    world: MineU
+    coordinates:
+      min-x: 125
+      min-y: 65
+      min-z: 122
+      max-x: 47
+      max-y: 114
+      max-z: 44
+    blocks:
+      diamond_ore: 0.30
+      emerald_ore: 0.25
+      ancient_debris: 0.25
+      netherite_block: 0.20
+    rankup-price: 10000000000
+    display-name: "§5Mine U"
+    description: "Mine divine"
+
+  # Mine V
+  mine-v:
+    world: MineV
+    coordinates:
+      min-x: 42
+      min-y: 116
+      min-z: 43
+      max-x: 120
+      max-y: 67
+      max-z: 121
+    blocks:
+      diamond_ore: 0.25
+      emerald_ore: 0.25
+      ancient_debris: 0.25
+      netherite_block: 0.25
+    rankup-price: 25000000000
+    display-name: "§5Mine V"
+    description: "Mine divine+"
+
+  # Mine W
+  mine-w:
+    world: MineW
+    coordinates:
+      min-x: 42
+      min-y: 69
+      min-z: 42
+      max-x: 120
+      max-y: 118
+      max-z: 120
+    blocks:
+      diamond_ore: 0.20
+      emerald_ore: 0.25
+      ancient_debris: 0.30
+      netherite_block: 0.25
+    rankup-price: 50000000000
+    display-name: "§9Mine W"
+    description: "Mine cosmique"
+
+  # Mine X
+  mine-x:
+    world: MineX
+    coordinates:
+      min-x: 45
+      min-y: 71
+      min-z: 43
+      max-x: 123
+      max-y: 120
+      max-z: 121
+    blocks:
+      diamond_ore: 0.20
+      emerald_ore: 0.20
+      ancient_debris: 0.30
+      netherite_block: 0.30
+    rankup-price: 100000000000
+    display-name: "§9Mine X"
+    description: "Mine cosmique+"
+
+  # Mine Y
+  mine-y:
+    world: MineY
+    coordinates:
+      min-x: 178
+      min-y: 67
+      min-z: 175
+      max-x: 80
+      max-y: 126
+      max-z: 77
+    blocks:
+      diamond_ore: 0.20
+      emerald_ore: 0.20
+      ancient_debris: 0.30
+      netherite_block: 0.30
+    rankup-price: 250000000000
+    display-name: "§bMine Y"
+    description: "Mine ultime"
+
+  # Mine Z - Rang maximum avant FREE
+  mine-z:
+    world: MineZ
+    coordinates:
+      min-x: 174
+      min-y: 67
+      min-z: 181
+      max-x: 76
+      max-y: 126
+      max-z: 83
+    blocks:
+      diamond_ore: 0.15
+      emerald_ore: 0.15
+      ancient_debris: 0.35
+      netherite_block: 0.35
+    rankup-price: 500000000000
+    display-name: "§6§lMine Z"
+    description: "Mine maximum"
+
+  # ========================================
+  #            MINES PRESTIGE
+  # ========================================
+
+  # Mine Prestige I (P1+)
+  mine-prestige1:
+    world: MineP1
+    coordinates:
+      min-x: 179
+      min-y: 126
+      min-z: 189
+      max-x: 81
+      max-y: 67
+      max-z: 91
+    blocks:
+      diamond_ore: 0.30
+      emerald_ore: 0.30
+      ancient_debris: 0.20
+      netherite_block: 0.199
+      beacon: 0.001
+    display-name: "§d§lMine Prestige I"
+    description: "Mine exclusive P1+ (0.1% beacons)"
+    required-prestige: 1
+    required-rank: "z"
+
+  # Mine Prestige XI (P11+)
+  mine-prestige11:
+    world: MineP11
+    coordinates:
+      min-x: 180
+      min-y: 67
+      min-z: 184
+      max-x: 82
+      max-y: 126
+      max-z: 86
+    blocks:
+      diamond_ore: 0.25
+      emerald_ore: 0.25
+      ancient_debris: 0.25
+      netherite_block: 0.245
+      beacon: 0.005
+    display-name: "§d§lMine Prestige XI"
+    description: "Mine exclusive P11+ (0.5% beacons)"
+    required-prestige: 11
+    required-rank: "z"
+
+  # Mine Prestige XXI (P21+)
+  mine-prestige21:
+    world: MineP21
+    coordinates:
+      min-x: 193
+      min-y: 82
+      min-z: 209
+      max-x: 95
+      max-y: 141
+      max-z: 111
+    blocks:
+      diamond_ore: 0.20
+      emerald_ore: 0.25
+      ancient_debris: 0.25
+      netherite_block: 0.29
+      beacon: 0.01
+    display-name: "§d§lMine Prestige XXI"
+    description: "Mine exclusive P21+ (1% beacons)"
+    required-prestige: 21
+    required-rank: "z"
+
+  # Mine Prestige XXXI (P31+)
+  mine-prestige31:
+    world: MineP31
+    coordinates:
+      min-x: 184
+      min-y: 72
+      min-z: 168
+      max-x: 86
+      max-y: 131
+      max-z: 70
+    blocks:
+      diamond_ore: 0.15
+      emerald_ore: 0.25
+      ancient_debris: 0.27
+      netherite_block: 0.30
+      beacon: 0.03
+    display-name: "§d§lMine Prestige XXXI"
+    description: "Mine exclusive P31+ (3% beacons)"
+    required-prestige: 31
+    required-rank: "z"
+
+  # Mine Prestige XLI (P41+)
+  mine-prestige41:
+    world: MineP41
+    coordinates:
+      min-x: 177
+      min-y: 82
+      min-z: 209
+      max-x: 79
+      max-y: 141
+      max-z: 111
+    blocks:
+      diamond_ore: 0.10
+      emerald_ore: 0.20
+      ancient_debris: 0.30
+      netherite_block: 0.35
+      beacon: 0.05
+    display-name: "§d§lMine Prestige XLI"
+    description: "Mine exclusive P41+ (5% beacons)"
+    required-prestige: 41
+    required-rank: "z"
+
+  # ========================================
+  #             MINES VIP
+  # ========================================
+
+  # Mine VIP I
+  mine-vip1:
+    world: MineVIP1
+    coordinates:
+      min-x: 177
+      min-y: 77
+      min-z: 194
+      max-x: 79
+      max-y: 136
+      max-z: 96
+    blocks:
+      diamond_ore: 0.35
+      emerald_ore: 0.30
+      ancient_debris: 0.13
+      netherite_block: 0.20
+      beacon: 0.02
+    display-name: "§6§lMine VIP I"
+    description: "Mine exclusive VIP (2% beacons)"
+    required-permission: "specialmine.vip"
+
+  # Mine VIP II
+  mine-vip2:
+    world: MineVIP2
+    coordinates:
+      min-x: 185
+      min-y: 77
+      min-z: 183
+      max-x: 87
+      max-y: 136
+      max-z: 85
+    blocks:
+      diamond_ore: 0.30
+      emerald_ore: 0.30
+      ancient_debris: 0.125
+      netherite_block: 0.25
+      beacon: 0.025
+    display-name: "§6§lMine VIP II"
+    description: "Mine exclusive VIP+ (2.5% beacons)"
+    required-permission: "specialmine.vip"
+
+# ========================================
+#        CONFIGURATION PRESTIGE
+# ========================================
+
+prestige:
+  max-level: 50
+  confirmation-timeout: 30  # secondes
+
+  # Conditions pour effectuer un prestige
+  requirements:
+    rank: "free"
+    no-bank-savings: true
+    no-active-investments: true
+    not-in-challenge: true
+
+  # Récompenses automatiques par tranche
+  automatic-rewards:
+    p1-10:
+      tokens: 50000  # 50k × niveau
+      keys:
+        type: "rare"
+        amount: 1
+      crystals:
+        level-range: [ 12, 16 ]
+        amount: 1
+
+    p11-20:
+      tokens: 500000  # 500k × (niveau-10)
+      keys:
+        type: "legendary"
+        amount: 1
+      crystals:
+        level-range: [ 13, 17 ]
+        amount: 1
+
+    p21-30:
+      tokens: 5000000  # 5M × (niveau-20)
+      keys:
+        type: "crystal"
+        amount: 1
+      special-items:
+        p21: "autominer_iron"
+        p23: "autominer_diamond"
+        p25: "autominer_emerald,book_beaconbreaker"
+        p27: "book_thunder"
+
+    p31-40:
+      tokens: 25000000  # 25M × (niveau-30)
+      crystals:
+        level-range: [ 15, 19 ]
+        amount: 1
+      special-items:
+        p35: "book_bomber"
+        p40: "book_unbreakable"
+
+    p41-50:
+      tokens: 100000000  # 100M × (niveau-40)
+      beacons: "1000 * ((niveau-40) ^ 2)"  # 1k × (niveau-40)²
+      armor-set: true
+      sword: true
+
+# ========================================
+#      CONFIGURATION ÉCONOMIE
+# ========================================
+
+economy:
+  default-money: 0
+  default-tokens: 0
+  max-money: 999999999999999  # 999 trillions
+  max-tokens: 999999999999999
+
+# Valeurs de vente des blocs
+# ========================================
+#         CORRECTION CONFIGURATION
+# ========================================
+
+# ✅ FORMAT CORRECT ATTENDU PAR LE CODE:
+block-values:
+  coal_ore:
+    coins: 10
+    tokens: 0
+    experience: 0
+  iron_ore:
+    coins: 25
+    tokens: 0
+    experience: 0
+  gold_ore:
+    coins: 50
+    tokens: 0
+    experience: 0
+  redstone_ore:
+    coins: 75
+    tokens: 0
+    experience: 0
+  lapis_ore:
+    coins: 100
+    tokens: 0
+    experience: 0
+  diamond_ore:
+    coins: 250
+    tokens: 0
+    experience: 0
+  emerald_ore:
+    coins: 500
+    tokens: 0
+    experience: 0
+  ancient_debris:
+    coins: 1000
+    tokens: 0
+    experience: 0
+  netherite_block:
+    coins: 2000
+    tokens: 0
+    experience: 0
+  stone:
+    coins: 1
+    tokens: 0
+    experience: 0
+  cobblestone:
+    coins: 1
+    tokens: 0
+    experience: 0
+
+# ========================================
+#     PERMISSIONS ET GROUPES
+# ========================================
+
+permissions:
+  default-group: "joueur"
+
+  groups:
+    joueur:
+      prefix: "§7[Joueur]"
+      permissions:
+        - "specialmine.basic"
+
+    vip:
+      prefix: "§6[VIP]"
+      permissions:
+        - "specialmine.basic"
+        - "specialmine.vip"
+        - "specialmine.rankup.auto"
+        - "specialmine.mine.vip1"
+        - "specialmine.mine.vip2"
+      inherit: [ "joueur" ]
+
+    admin:
+      prefix: "§c[Admin]"
+      permissions:
+        - "specialmine.*"
+      inherit: [ "vip" ]
+
+# ========================================
+#          ENCHANTEMENTS
+# ========================================
+# Paramètres des enchantements custom
+
+enchantments:
+  # Enchantements économiques - Paramètres Greed
+  greed:
+    base-chance: 0.05           # 5% de chance de base pour tous les Greeds
+    luck-bonus-per-level: 0.002 # +0.2% par niveau de Luck
+    token-multiplier: 5         # Tokens par niveau de Token Greed
+    exp-multiplier: 50          # XP par niveau d'Exp Greed
+    money-multiplier: 10        # Coins par niveau de Money Greed
+
+  # Combustion
+  combustion:
+    max-gauge: 1000             # Jauge maximum
+    decay-per-second: 1         # Décroissance par seconde
+    min-gain-per-block: 1       # Gain minimum par bloc
+    max-gain-ratio: 0.1         # Gain max = niveau / 10
+
+  # Abondance
+  abundance:
+    duration-seconds: 60        # Durée de l'effet en secondes
+    multiplier: 2.0             # Multiplicateur des gains
+    base-chance: 0.000001       # 0.0001% par niveau
+
+  # Clés
+  keys:
+    base-chance: 0.0001
+    probabilities:
+      cristal: 0.00005
+      legendaire: 0.00995
+      rare: 0.09
+      peu-commune: 0.20
+      commune: 0.70
+
+  # Fortune
+  fortune:
+    multiplier-per-level: 0.2   # +20% par niveau
+
+  # Efficacité
+  efficiency:
+    max-level: 100               # Niveau maximum
+    speed-bonus-per-level: 0.1  # Bonus de vitesse par niveau
+
+  # Solidité
+  durability:
+    bonus-per-level: 0.1        # +10% de durabilité par niveau
+    max-level: 20
+
+  # Enchantements de mobilité
+  mobility:
+    night-vision:
+      max-level: 1
+      cost: 150000
+
+    speed:
+      max-level: 3
+      base-cost: 100000
+      cost-multiplier: 2        # Coût = base * niveau²
+
+    haste:
+      max-level: 5
+      base-cost: 500000
+      cost-multiplier: 3        # Coût = base * niveau³
+
+    jump-boost:
+      max-level: 5
+      base-cost: 75000
+      cost-multiplier: 3
+
+    escalator:
+      max-level: 1
+      cost: 200000
+      min-air-blocks: 2         # Blocs d'air requis à la surface
+
+  # Enchantements spéciaux
+  special:
+    luck:
+      max-level: 500
+      bonus-per-level: 0.002    # +0.2% par niveau
+
+    laser:
+      max-level: 2000
+      base-chance: 0.00002      # 0.002% par niveau
+      max-distance: 1000         # Distance maximum du laser
+      radius: 1                 # Rayon du laser (1 bloc)
+
+    explosion:
+      max-level: 100
+      base-chance: 0.0002       # 0.02% par niveau
+      min-radius: 1             # Rayon minimum
+      max-radius: 3             # Rayon maximum
+
+# ========================================
+#        COÛTS DES ENCHANTEMENTS
+# ========================================
+# Formules de coût pour chaque enchantement
+
+costs:
+  # Enchantements économiques
+  token_greed:
+    base: 5000
+    exponent: 1.5               # Coût = base * niveau^exponent
+
+  exp_greed:
+    base: 3000
+    exponent: 1.5
+
+  money_greed:
+    base: 4000
+    exponent: 1.5
+
+  key_greed:
+    base: 500000
+    exponent: 1.8
+
+  abundance:
+    base: 3000
+    exponent: 1.5
+
+  combustion:
+    base: 5000
+    exponent: 1.5
+
+  pet_xp:
+    base: 2000
+    exponent: 1.5
+
+  # Enchantements d'efficacité
+  efficiency:
+    base: 10000
+    exponent: 2.0               # Plus cher exponentiellement
+
+  fortune:
+    base: 2000
+    exponent: 1.6
+
+  durability:
+    base: 10000
+    exponent: 5.0               # Très cher
+
+  # Enchantements de mobilité (coûts fixes ou simples)
+  night_vision:
+    base: 150000
+    exponent: 1.0               # Coût fixe
+
+  speed:
+    base: 100000
+    exponent: 2.0
+
+  haste:
+    base: 500000
+    exponent: 3.0
+
+  jump_boost:
+    base: 75000
+    exponent: 3.0
+
+  escalator:
+    base: 200000
+    exponent: 1.0               # Coût fixe
+
+  # Enchantements spéciaux
+  luck:
+    base: 3000
+    exponent: 1.5
+
+  laser:
+    base: 20000
+    exponent: 2.0
+
+  explosion:
+    base: 25000
+    exponent: 1.05              # Croissance lente
+
+# ========================================
+#          PRIX DE VENTE
+# ========================================
+# Prix de vente des items pour /sell
+
+sell-prices:
+  # Blocs de base
+  stone: 1
+  cobblestone: 1
+  dirt: 0
+  grass_block: 1
+
+  # Minerais bruts
+  coal_ore: 5
+  iron_ore: 10
+  gold_ore: 25
+  redstone_ore: 15
+  lapis_ore: 20
+  diamond_ore: 50
+  emerald_ore: 75
+  ancient_debris: 200
+
+  # Minerais deepslate
+  deepslate_coal_ore: 6
+  deepslate_iron_ore: 12
+  deepslate_gold_ore: 30
+  deepslate_redstone_ore: 18
+  deepslate_lapis_ore: 25
+  deepslate_diamond_ore: 60
+  deepslate_emerald_ore: 90
+
+  # Items raffinés
+  coal: 3
+  iron_ingot: 8
+  gold_ingot: 20
+  redstone: 2
+  lapis_lazuli: 3
+  diamond: 40
+  emerald: 60
+  netherite_block: 150
+  netherite_ingot: 800
+
+  # Items de craft
+  iron_nugget: 1
+  gold_nugget: 2
+
+  # Autres blocs utiles
+  obsidian: 5
+  quartz: 4
+
+  # Blocs de construction
+  oak_log: 2
+  spruce_log: 2
+  birch_log: 2
+  jungle_log: 2
+  acacia_log: 2
+  dark_oak_log: 2
+  crimson_stem: 3
+  warped_stem: 3
+
+# ========================================
+#            PIOCHE LÉGENDAIRE
+# ========================================
+
+pickaxe:
+  # Position obligatoire
+  required-slot: 0              # Slot 0 (premier slot de l'inventaire)
+
+  # Enchantements par défaut
+  default-enchantments:
+    token_greed: 5
+    efficiency: 3
+    durability: 1
+
+  # Protection
+  protect-from-drop: true       # Empêche de jeter la pioche
+  protect-from-move: true       # Empêche de déplacer la pioche
+  protect-from-commands: true   # Bloque les commandes dangereuses
+  auto-return-slot: true        # Remet automatiquement au bon slot
+
+  # Fonctionnement hors mine
+  outside-mine:
+    allow-efficiency: true      # Efficacité fonctionne hors mine
+    allow-durability: true      # Solidité fonctionne hors mine
+    allow-mobility: true        # Mobilité fonctionne hors mine
+    allow-greed: false          # Greeds NE fonctionnent PAS hors mine
+    allow-special: false        # Effets spéciaux NE fonctionnent PAS hors mine
+
+# ========================================
+#         SYSTÈME DE NOTIFICATIONS
+# ========================================
+
+notifications:
+  # Action Bar (Greed notifications)
+  action-bar:
+    enabled: true
+    cooldown-ms: 1000           # 1 seconde entre notifications
+    accumulation-window-ms: 3000 # 3 secondes pour cumuler même type
+    max-queue-size: 10          # Maximum 10 notifications en attente
+
+  # Scoreboard
+  scoreboard:
+    enabled: true
+    update-interval-seconds: 20 # Mise à jour toutes les 20 secondes
+    auto-create: true           # Crée automatiquement à la connexion
+
+  # Chat (récapitulatif minute)
+  chat:
+    enabled: true
+    summary-interval-seconds: 60 # Récapitulatif toutes les minutes
+    require-mining-activity: true # Seulement si le joueur a miné
+    include-totals: true        # Inclut les totaux actuels
+
+# ========================================
+#          INTERFACE UTILISATEUR
+# ========================================
+
+gui:
+  # Couleurs des statuts d'enchantements
+  colors:
+    upgradeable: "§a"          # Vert - Améliorable
+    insufficient: "§c"         # Rouge - Tokens insuffisants
+    new: "§e"                   # Jaune - Nouveau
+    maxed: "§2"                 # Vert foncé - Niveau max
+
+  # Messages de l'interface
+  messages:
+    max-level: "§c❌ Niveau maximum atteint"
+    insufficient-tokens: "§cTokens insuffisants!"
+    upgrade-success: "§a✅ Enchantement amélioré!"
+    auto-enabled: "§a✅ Auto-amélioration activée"
+    auto-disabled: "§c❌ Auto-amélioration désactivée"
+
+# ========================================
+#           MESSAGES
+# ========================================
+
+messages:
+  # Messages généraux
+  prefix: "§6[PrisonTycoon]§r "
+  no-permission: "§cVous n'avez pas la permission!"
+  player-only: "§cCette commande ne peut être exécutée que par un joueur!"
+  invalid-player: "§cJoueur introuvable ou hors ligne!"
+
+  # Messages de la pioche
+  pickaxe:
+    already-have: "§cVous avez déjà une pioche légendaire!"
+    inventory-full: "§cVotre inventaire est plein!"
+    given: "§a✅ Pioche légendaire obtenue!"
+    cannot-drop: "§c❌ Vous ne pouvez pas jeter la pioche légendaire!"
+    cannot-move: "§c❌ La pioche légendaire doit rester dans le slot 1!"
+    wrong-slot: "§c❌ La pioche légendaire doit être dans le slot 1 pour fonctionner!"
+    action-blocked: "§c❌ Action interdite avec la pioche légendaire!"
+    durability-broken: "§c⚠️ Votre pioche est endommagée! Réparez-la pour réactiver tous les enchantements."
+    returned-to-slot: "§e⚠️ Pioche légendaire replacée dans le slot 1 (position obligatoire)"
+
+  # Messages des mines
+  mine:
+    only-legendary: "§c❌ Seule la pioche légendaire peut miner dans cette zone!"
+    cannot-place: "§c❌ Impossible de placer des blocs dans une mine!"
+    not-found: "§cMine introuvable dans la configuration!"
+    regenerating: "§cLa mine est déjà en cours de régénération!"
+    generated: "§aMine générée avec succès!"
+    generation-started: "§7Génération de la mine en cours..."
+
+  # Messages économiques
+  economy:
+    limit-reached: "§cLimite atteinte!"
+    tokens-given: "§a✅ Tokens donnés avec succès!"
+    tokens-received: "§a📥 Vous avez reçu des tokens!"
+
+  # Messages des enchantements
+  enchantments:
+    abundance-activated: "§6🌟 ABONDANCE ACTIVÉE! §eGains doublés pendant %duration% secondes!"
+    key-obtained: "§e🗝️ Clé %type% obtenue!"
+    laser-activated: "§c⚡ Laser activé! §e%blocks% blocs détruits en ligne (rayon %radius%)!"
+    explosion-activated: "§4💥 Explosion rayon %radius%! §e%blocks% blocs détruits!"
+    escalator-used: "§a✨ Escalateur activé! Téléportation vers la surface."
+    escalator-blocked: "§cImpossible de se téléporter: surface obstruée!"
+    outside-mine-restriction: "§c⚠️ Hors mine: seuls efficacité, solidité et mobilité actifs!"
+
+  rankup:
+    success: "§a✅ Rankup réussi! Nouveau rang: {rank}"
+    insufficient-funds: "§c❌ Fonds insuffisants! Coût: {cost}"
+    max-rank: "§e⭐ Rang maximum atteint!"
+
+  prestige:
+    success: "§6🏆 Prestige {level} atteint! Félicitations!"
+    broadcast: "§6🏆 {player} a atteint le Prestige {level}!"
+    insufficient-requirements: "§c❌ Conditions non remplies pour le prestige"
+    confirmation: "§e⚠ Tapez /prestige confirmer dans les 30 secondes"
+
+# ========================================
+#         OPTIMISATIONS
+# ========================================
+
+performance:
+  # Limite de sauvegarde
+  max-save-batch-size: 50     # Nombre maximum de joueurs sauvegardés en une fois
+
+  # Cache
+  cache-max-size: 1000        # Nombre maximum de joueurs en cache
+  cache-expire-minutes: 30    # Expiration du cache en minutes
+
+  # Génération de mines
+  mine-generation-batch: 1000 # Blocs traités par batch
+  mine-generation-delay: 1    # Délai entre les batches (ms)
+
+  # Tâches
+  task-intervals:
+    action-bar-ticks: 20      # ActionBar toutes les 20 ticks (1s)
+    scoreboard-ticks: 100     # RÉDUIT : Scoreboard toutes les 100 ticks (5s) au lieu de 400 (20s)
+    chat-ticks: 1200          # Chat toutes les 1200 ticks (60s)
+    auto-save-ticks: 6000     # Sauvegarde toutes les 6000 ticks (5min)
+    combustion-ticks: 200      # Combustion toutes les 200 ticks (10s)
+    auto-upgrade-ticks: 200   # Auto-upgrade tous les 200 ticks (10s)
+
+  # Tâches asynchrones
+  async-save: true            # Sauvegarde asynchrone
+  async-mine-generation: true # Génération de mine asynchrone
+
+# ========================================
+#           SÉCURITÉ
+# ========================================
+
+security:
+  # Limites de valeurs
+  max-currency-value: 9223372036854775807  # Long.MAX_VALUE / 2
+  max-enchantment-level: 2147483647        # Integer.MAX_VALUE
+
+  # Protection contre les abus
+  max-upgrade-per-click: 1000   # Amélioration maximum en un clic
+  cooldown-commands: 1000       # Cooldown entre commandes (ms)
+
+  # Validation
+  validate-coordinates: true    # Valide les coordonnées des mines
+  validate-probabilities: true # Valide que les probabilités totalisent 1.0
+  validate-enchantment-costs: true # Valide les coûts d'enchantements
+
+# ========================================
+#           BASE DE DONNÉES
+# ========================================
+
+database:
+  # Type: POSTGRESQL, YAML (fichiers), MySQL, SQLite (futures versions)
+  type: "POSTGRESQL"
+
+  # Options pour PostgreSQL
+  postgresql:
+    host: "localhost"
+    port: 5432
+    name: "prisontycoon"
+    user: "user"
+    password: "password"
+
+# ========================================
+#        SURCHARGE DE MINE (OVERLOAD)
+# ========================================
+
+overload:
+  thresholds: [ 0.0, 0.20, 0.40, 0.60, 0.80, 1.00 ]
+  multipliers: [ 1.00, 1.10, 1.25, 1.50, 1.75, 2.00 ]
+  decay-per-second: 0.05
+  active-window-ms: 3000
+  hologram-refresh-ticks: 100
+
+
+# ========================================
+#        FONCTIONNALITÉS AVANCÉES
+# ========================================
+
+advanced:
+  # Auto-amélioration
+  auto-upgrade:
+    enabled: true
+    check-interval: 200       # Ticks (10 secondes)
+    max-per-check: 5          # Améliorations max par vérification
+    required-permission: "specialmine.vip" # Permission requise
+
+  # Statistiques
+  statistics:
+    enabled: true
+    track-detailed: true      # Statistiques détaillées
+    track-blocks-mined: true  # Distinction blocs minés/cassés
+    track-greed-triggers: true # Comptage des déclenchements Greed
+
+  # Événements custom
+  custom-events:
+    enabled: true
+
+  # Métriques
+  metrics:
+    enabled: true
+    bstats: true              # Envoie des statistiques anonymes
+
+# ========================================
+#            DEBUG ET LOGS
+# ========================================
+
+logging:
+  # Niveaux de log
+  log-level: "INFO"           # DEBUG, INFO, WARNING, ERROR
+  log-enchantment-triggers: false # Log chaque déclenchement d'enchantement
+  log-block-mining: false    # Log chaque bloc miné
+  log-greed-notifications: false # Log notifications Greed
+  log-performance: true      # Log performances des tâches
+
+  # Fichiers de log séparés
+  separate-files:
+    enabled: false
+    enchantments-file: "enchantments.log"
+    mining-file: "mining.log"
+    economy-file: "economy.log"
+
+# Version du fichier de configuration (ne pas modifier)
+config-version: 2
+
+
+
+black-market:
+  # Fréquence de relocalisation en heures
+  relocation-hours: 4
+
+  # Probabilités des événements (0.0 à 1.0)
+  raid-chance: 0.15        # 15% de chance de raid lors d'une relocalisation
+  ambush-chance: 0.10      # 10% de chance d'embuscade à l'ouverture
+  scam-chance: 0.05        # 5% de chance d'arnaque lors d'un achat
+
+  # Durée d'un raid en heures
+  raid-duration-hours: 2
+
+  # Emplacements possibles du marché noir
+  locations:
+    sous-crane:
+      name: "§8Grotte Cachée"
+      world: "Spawn"
+      x: -159.5
+      y: 72.5
+      z: -11.5
+      yaw: 135.0
+      pitch: 0.0
+      is_sitting: true
+      turn_to_player: true
+      turn_to_player_distance: 8
+      danger-level: 0.4
+
+    cave:
+      name: "§2Grotte Cachée"
+      world: "Spawn"
+      x: -41.5
+      y: 68
+      z: 105.5
+      yaw: -45.0
+      pitch: 5.0
+      is_sitting: true
+      turn_to_player: true
+      turn_to_player_distance: 10
+      danger-level: 0.2
+
+    chateau:
+      name: "§6Château"
+      world: "Spawn"
+      x: -118.5
+      y: 95
+      z: -187.5
+      yaw: 0.0
+      pitch: 0.0
+      is_sitting: false
+      turn_to_player: true
+      turn_to_player_distance: 12
+      danger-level: 0.6
+
+    sewers:
+      name: "§7Égouts de la Ville"
+      world: "Spawn"
+      x: 41.5
+      y: 64
+      z: -49.5
+      yaw: 90.0
+      pitch: 0.0
+      is_sitting: false
+      turn_to_player: true
+      turn_to_player_distance: 10
+      danger-level: 0.3
+
+# ========================================
+#           SYSTÈME BANCAIRE
+# ========================================
+
+bank:
+  # Configuration du compte d'épargne
+  savings:
+    # Plafond de base en millions (améliorable par niveau bancaire)
+    base-limit-millions: 10
+
+    # Taux d'intérêt de base (5% toutes les 12h)
+    base-interest-rate: 0.05
+
+    # Période d'intérêts en millisecondes (12h = 43200000)
+    interest-period-ms: 43200000
+
+    # Bonus d'intérêts par niveau bancaire (+1% par niveau)
+    interest-bonus-per-level: 0.01
+
+    # Bonus de plafond par niveau bancaire (+20% par niveau)
+    limit-bonus-per-level: 0.20
+
+  # Configuration des investissements
+  investments:
+    # Fluctuation des prix (toutes les 5 minutes)
+    fluctuation-interval-minutes: 5
+
+    # Facteur de stabilité maximum (réduit la volatilité)
+    max-stability-factor: 0.5
+
+    # Bonus de popularité par investissement
+    popularity-bonus-per-investment: 0.001
+
+    # Multiplicateur de volatilité pour les blocs populaires
+    stability-threshold: 1000
+
+    # Valeurs de base des blocs d'investissement
+    base-values:
+      cobblestone: 10.0
+      stone: 15.0
+      coal_ore: 25.0
+      iron_ore: 45.0
+      copper_ore: 35.0
+      gold_ore: 75.0
+      diamond_ore: 150.0
+      emerald_ore: 200.0
+      beacon: 500.0
+
+    # Volatilité de base des blocs (plus élevée = plus de fluctuation)
+    base-volatility:
+      cobblestone: 0.15
+      stone: 0.12
+      coal_ore: 0.10
+      iron_ore: 0.08
+      copper_ore: 0.09
+      gold_ore: 0.06
+      diamond_ore: 0.05
+      emerald_ore: 0.04
+      beacon: 0.03
+
+    # Nombre maximum d'entrées d'historique par bloc
+    max-history-entries: 100
+
+  # Configuration du coffre-fort (Prestige 10+)
+  safe:
+    # Capacité de base en coins
+    base-capacity: 1000000000  # 1 milliard
+
+    # Frais de retrait (pourcentage)
+    withdrawal-fee: 0.20  # 20%
+
+    # Frais de gestion (pourcentage du solde total)
+    maintenance-fee: 0.10  # 10%
+
+    # Période des frais de gestion en millisecondes (12h)
+    maintenance-period-ms: 43200000
+
+    # Prestige minimum requis
+    required-prestige-level: 10
+
+  # Configuration des niveaux bancaires
+  levels:
+    # Niveau maximum
+    max-level: 10
+
+    # Multiplicateur pour les dépôts requis (base: 1M coins)
+    deposit-requirement-base: 1000000
+    deposit-requirement-multiplier: 5.0  # 1M, 5M, 25M, 125M, etc.
+
+    # Coût en expérience (base: 10k XP)
+    experience-cost-base: 10000
+    experience-cost-multiplier: 3.0  # 10k, 30k, 90k, 270k, etc.
+
+  # Configuration des transferts
+  transfers:
+    # Frais de transfert (pourcentage)
+    fee-percentage: 0.02  # 2%
+
+    # Montant minimum de transfert
+    minimum-amount: 1000
+
+    # Cooldown entre transferts (en secondes)
+    cooldown-seconds: 30
+
+  # Bonus métier Commerçant
+  trader-bonuses:
+    # Niveau 3+ : informations détaillées sur les investissements
+    detailed-info-level: 3
+
+    # Niveau 5+ : levier x2 sur les investissements
+    leverage-multiplier-level: 5
+    leverage-multiplier: 2.0
+
+  # Limitations et sécurité
+  limits:
+    # Montant maximum par transaction
+    max-transaction-amount: 1000000000  # 1 milliard
+
+    # Nombre maximum d'investissements par joueur par type
+    max-investment-per-block: 100000
+
+    # Cooldown anti-spam (en secondes)
+    transaction-cooldown: 1
+
+  # Messages et notifications
+  notifications:
+    # Notifications d'intérêts automatiques
+    interest-notifications: true
+
+    # Notifications de frais de gestion
+    maintenance-notifications: true
+
+    # Notifications de fluctuations importantes (>10%)
+    major-fluctuation-notifications: true
+    major-fluctuation-threshold: 0.10
+
+
+# ========================================
+#          CONFIGURATION CRATES
+# ========================================
+
+crates:
+  # Positions des crates dans le monde
+  locations:
+    # Crate Commune
+    crate_commune:
+      world: "Spawn"          # Nom du monde
+      x: -7                  # Coordonnée X
+      y: 71                   # Coordonnée Y
+      z: 43                  # Coordonnée Z
+      type: "COMMUNE"         # Type de crate
+
+    # Crate Peu Commune
+    crate_peu_commune:
+      world: "Spawn"
+      x: -9
+      y: 71
+      z: 45
+      type: "PEU_COMMUNE"
+
+    # Crate Rare
+    crate_rare:
+      world: "Spawn"
+      x: -12
+      y: 71
+      z: 45
+      type: "RARE"
+
+    # Crate Légendaire
+    crate_legendaire:
+      world: "Spawn"
+      x: -14
+      y: 71
+      z: 43
+      type: "LEGENDAIRE"
+
+    # Crate Cristal
+    crate_cristal:
+      world: "Spawn"
+      x: -15
+      y: 71
+      z: 40
+      type: "CRISTAL"
+
+    crate_vote:
+      world: "Spawn"
+      x: -6
+      y: 71
+      z: 40
+      type: "VOTE"
+
+  # Configuration des animations
+  animations:
+    duration: 4000              # Durée en millisecondes (4 secondes)
+    particle-intensity: 30      # Intensité des particules
+    sound-enabled: true         # Activer les sons
+
+  # Configuration des effets ambiants
+  ambient-effects:
+    enabled: true               # Effets ambiants activés
+    particle-chance: 0.3        # Chance de spawn des particules (30%)
+    effect-radius: 10           # Rayon d'effet autour des joueurs
+    update-interval: 40         # Intervalle en ticks (2 secondes)
+
+# ========================================
+#     RÉCOMPENSES DES CRATES
+# ========================================
+
+# Note: Les récompenses sont définies dans le code (CrateType.java)
+# mais vous pouvez les personnaliser ici si besoin
+
+crate-rewards:
+  # Multiplicateurs de récompenses (optionnel)
+  money-multiplier: 1.0         # x1 par défaut
+  tokens-multiplier: 1.0        # x1 par défaut
+
+  # Types de vouchers disponibles
+  voucher-types:
+    - "money_boost_small"       # Boost argent petit
+    - "money_boost_medium"      # Boost argent moyen
+    - "money_boost_large"       # Boost argent grand
+    - "token_boost_small"       # Boost token petit
+    - "token_boost_medium"      # Boost token moyen
+    - "token_boost_large"       # Boost token grand
+    - "xp_boost_small"          # Boost XP petit
+    - "xp_boost_medium"         # Boost XP moyen
+    - "xp_boost_large"          # Boost XP grand
+
+  # Types d'automineurs disponibles
+  autominer-types:
+    - "iron"                    # Autominer fer
+    - "diamond"                 # Autominer diamant
+    - "emerald"                 # Autominer émeraude
+    - "netherite"               # Autominer netherite
+
+# ========================================
+#      CONFIGURATION AVANCÉE
+# ========================================
+
+crate-advanced:
+  # Cooldown entre les interactions (ms)
+  interaction-cooldown: 1000    # 1 seconde
+
+  # Messages personnalisés
+  messages:
+    no-key: "§c❌ Vous n'avez pas de clé {type} pour ouvrir cette crate!"
+    opening: "§6🔑 Ouverture de la crate {type}..."
+    reward-gained: "§a✅ {reward} ajouté à votre inventaire!"
+    inventory-full: "§e⚠ Inventaire plein! L'item a été lâché au sol."
+    cooldown: "§cAttendez avant d'interagir à nouveau avec cette crate!"
+
+  # Sécurité
+  protection:
+    prevent-break: true         # Empêcher la destruction des crates
+    prevent-place: true         # Empêcher la pose sur les crates
+
+  # Performance
+  performance:
+    max-particles-per-tick: 50  # Limite de particules par tick
+    disable-effects-if-no-players: true  # Désactive effets si aucun joueur proche
+
+
+warps:
+  # Warp Spawn (point de téléportation principal)
+  spawn:
+    display-name: "§e⭐ Spawn"
+    type: "SPAWN"              # Types: SPAWN, MINE, CRATE, CAVE, SHOP, PVP, EVENT, OTHER
+    world: "Spawn"             # Nom du monde
+    x: 0                       # Coordonnée X
+    y: 100                     # Coordonnée Y
+    z: 0                       # Coordonnée Z
+    yaw: 0.0                   # Orientation (optionnel)
+    pitch: 0.0                 # Inclinaison (optionnel)
+    permission: ""             # Permission requise (optionnel)
+    head-material: "PLAYER_HEAD" # Matériau pour le GUI
+    head-texture: ""           # Texture base64 personnalisée (optionnel)
+    enabled: true              # Warp activé
+    description: "Point de spawn principal du serveur"
+
+  # Warp vers la zone des crates
+  crates:
+    display-name: "§d📦 Crates"
+    type: "CRATE"
+    world: "Spawn"
+    x: -10
+    y: 70
+    z: 35
+    yaw: 0.0
+    pitch: 0.0
+    permission: ""
+    head-material: "CHEST"
+    head-texture: ""
+    enabled: true
+    description: "Zone des crates et récompenses"
+
+  # Accès rapide banque (sera configuré précisément plus tard)
+  banque:
+    display-name: "§6💰 Banque"
+    type: "OTHER"
+    world: "Spawn"
+    x: 25
+    y: 70
+    z: -15
+    yaw: 90.0
+    pitch: 0.0
+    permission: ""
+    head-material: "GOLD_INGOT"
+    head-texture: ""
+    enabled: true
+    description: "Banque: épargne, investissements et coffre-fort"
+
+  # Accès rapide recherche (placeholder futur)
+  recherche:
+    display-name: "§b🔬 Recherche"
+    type: "OTHER"
+    world: "Spawn"
+    x: -30
+    y: 72
+    z: 10
+    yaw: -45.0
+    pitch: 0.0
+    permission: ""
+    head-material: "ENCHANTING_TABLE"
+    head-texture: ""
+    enabled: true
+    description: "Centre de recherche (placeholder)"
+
+  # Warp vers les caves
+  caves:
+    display-name: "§8🕳 Caves"
+    type: "CAVE"
+    world: "Cave"
+    x: 19.5
+    y: 8
+    z: -30.5
+    yaw: 0.0
+    pitch: 0.0
+    permission: ""
+    head-material: "COBBLESTONE"
+    head-texture: ""
+    enabled: true
+    description: "Explorez les caves mystérieuses"
+
+  # Warp vers la zone PvP
+  pvp:
+    display-name: "§c⚔ Zone PvP"
+    type: "PVP"
+    world: "PvP"
+    x: 0
+    y: 100
+    z: 0
+    yaw: 0.0
+    pitch: 0.0
+    permission: "specialmine.pvp"
+    head-material: "DIAMOND_SWORD"
+    head-texture: ""
+    enabled: true
+    description: "Zone de combat joueur contre joueur"
+
+  # Warp vers les magasins
+  shops:
+    display-name: "§a🏪 Magasins"
+    type: "SHOP"
+    world: "Market"
+    x: 0.5
+    y: 74
+    z: 0.5
+    yaw: 0.0
+    pitch: 0.0
+    permission: ""
+    head-material: "EMERALD"
+    head-texture: ""
+    enabled: true
+    description: "Zone commerciale du serveur"
+
+  # Exemple de warp d'événement
+  event_zone:
+    display-name: "§5🎉 Zone Événement"
+    type: "EVENT"
+    world: "Event"
+    x: 0
+    y: 80
+    z: 0
+    yaw: 0.0
+    pitch: 0.0
+    permission: "specialmine.event"
+    head-material: "FIREWORK_ROCKET"
+    head-texture: ""
+    enabled: false             # Désactivé par défaut
+    description: "Zone réservée aux événements spéciaux"
